@@ -6,14 +6,22 @@
     <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#111827" />
+    <meta name="theme-color" content="#FFFFFF" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="TurnoClaro" />
     <meta name="description" content="Agenda y caja simples para profesionales de belleza." />
     <title>TurnoClaro</title>
-    <script type="module" crossorigin src="./assets/index-r93aZL9f.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-5ORebn2j.css">
+    <script>
+      window.__deferredInstallPrompt = null;
+      window.addEventListener('beforeinstallprompt', function (event) {
+        event.preventDefault();
+        window.__deferredInstallPrompt = event;
+        window.dispatchEvent(new Event('turnoclaro-installprompt'));
+      });
+    </script>
+    <script type="module" crossorigin src="./assets/index-D37NoCXJ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D1dNzFft.css">
   </head>
   <body>
     <div id="root"></div>

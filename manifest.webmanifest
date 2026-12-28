@@ -1,4 +1,5 @@
 {
+  "id": "./",
   "name": "TurnoClaro",
   "short_name": "TurnoClaro",
   "description": "Agenda y caja simples para profesionales de belleza.",
@@ -7,8 +8,8 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#F8F9FB",
-  "theme_color": "#111827",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
   "icons": [
     {
       "src": "./icons/icon-192.png",
