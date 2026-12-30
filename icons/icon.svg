@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Salón Estética Pro — flor de loto</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7F4FD"/>
+      <stop offset="1" stop-color="#EDE9FE"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+
+  <!-- outer left petal, wide and rounded -->
+  <path fill="#6D28D9" d="M246 356
+    C196 372 118 356 86 318
+    C70 298 84 276 112 282
+    C164 294 214 324 250 350
+    Z"/>
+  <!-- outer right petal -->
+  <path fill="#6D28D9" d="M266 356
+    C316 372 394 356 426 318
+    C442 298 428 276 400 282
+    C348 294 298 324 262 350
+    Z"/>
+
+  <!-- inner left petal -->
+  <path fill="#7C3AED" stroke="#F3EEFF" stroke-width="8" stroke-linejoin="round" d="M244 352
+    C196 338 142 286 136 232
+    C132 204 154 188 176 204
+    C214 232 242 292 254 346
+    Z"/>
+  <!-- inner right petal -->
+  <path fill="#7C3AED" stroke="#F3EEFF" stroke-width="8" stroke-linejoin="round" d="M268 352
+    C316 338 370 286 376 232
+    C380 204 358 188 336 204
+    C298 232 270 292 258 346
+    Z"/>
+
+  <!-- center petal, rounded tip -->
+  <path fill="#7C3AED" stroke="#F3EEFF" stroke-width="8" stroke-linejoin="round" d="M256 360
+    C206 312 204 214 232 168
+    C242 150 270 150 280 168
+    C308 214 306 312 256 360
+    Z"/>
+
+</svg>
