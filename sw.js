@@ -1,4 +1,4 @@
-const CACHE = 'salon-estetica-pro-v20'
+const CACHE = 'salon-estetica-pro-v21'
 const PRECACHE = [
   './',
   './index.html',
