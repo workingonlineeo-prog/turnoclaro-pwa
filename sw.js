@@ -1,4 +1,4 @@
-const CACHE = 'salon-estetica-pro-v23'
+const CACHE = 'salon-estetica-pro-v24'
 const PRECACHE = [
   './',
   './index.html',
@@ -44,4 +44,30 @@ self.addEventListener('fetch', (event) => {
       return cached || fetched
     }),
   )
+})
+
+self.addEventListener('push', (event) => {
+  let data = { title: 'Salón Estética Pro', body: '' }
+  try {
+    if (event.data) data = { ...data, ...event.data.json() }
+  } catch {
+    if (event.data) data.body = event.data.text()
+  }
+  event.waitUntil(self.registration.showNotification(data.title || 'Salón Estética Pro', {
+    body: data.body || '',
+    icon: './icons/icon-192.png',
+    badge: './icons/icon-192.png',
+    data: { url: data.url || './#/' },
+  }))
+})
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close()
+  const target = (event.notification.data && event.notification.data.url) || './#/'
+  event.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((clients) => {
+    for (const client of clients) {
+      if ('focus' in client) return client.focus()
+    }
+    if (self.clients.openWindow) return self.clients.openWindow(target)
+  }))
 })
